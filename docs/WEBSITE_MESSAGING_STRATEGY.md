@@ -1,6 +1,6 @@
 # Any Walks website: messaging strategy
 
-Proposal, 1 January 2027. Nothing here is live. The copy that follows from it is in [WEBSITE_COPY_REWRITE.md](WEBSITE_COPY_REWRITE.md), the pages in [WEBSITE_STRUCTURE_REVIEW.md](WEBSITE_STRUCTURE_REVIEW.md), the work in [WEBSITE_CHANGE_PLAN.md](WEBSITE_CHANGE_PLAN.md).
+1 January 2027. Built the same day at the owner's request, on the hidden review site and in the test app. Nothing is live. The copy that follows from it is in [WEBSITE_COPY_REWRITE.md](WEBSITE_COPY_REWRITE.md), the pages in [WEBSITE_STRUCTURE_REVIEW.md](WEBSITE_STRUCTURE_REVIEW.md), the work in [WEBSITE_CHANGE_PLAN.md](WEBSITE_CHANGE_PLAN.md).
 
 ## The short version
 
@@ -165,10 +165,16 @@ While the buttons lead to the test app, a line under the search field on the hom
 
 "Make every trip count." can stay as the line of the brand, on the share picture and in the foot. It was approved as a brand line on 31 December 2026, so moving it out of the headline needs the owner's yes.
 
-## Decisions for the owner
+## Decisions taken
 
-1. **Headline:** number 1, with "Make every trip count." kept as the brand line?
-2. **Menu:** "Families" and "Save money" in, "Tickets" and "Guides and stories" down to the phone menu and the foot?
-3. **For creators:** the page gets new words. The sentence about royalties stays exactly as approved. May the rest change?
-4. **Privacy & Data Guide:** the page keeps the name you chose. ChatGPT suggested "What we count" instead.
-5. **Facts marked "check"** in the copy: who confirms them before launch?
+The owner asked for the work to be done and for the decisions to be made on the way. Each one can be turned round in the review week.
+
+| Question | Decision | Why |
+|---|---|---|
+| Headline | "Spend less time planning your city trip." | It says what one gets. "Make every trip count." moved to the foot |
+| Menu | How it works, Destinations, Families, Save money, The app, For creators | What people come for. Tickets, Plan a trip, Guides and stories are in the menu on a phone and in the foot |
+| For creators | New, simpler words. The sentence about royalties, the one about agreeing to the terms, the four questions, 18 and over stay word for word | The owner asked for words a child understands |
+| Name of the guide | "Privacy & Data Guide" stays | The owner chose it |
+| Family ticket of Prague Castle | Left out | Only a price list of 2024 was found |
+| Facts marked "check" | Checked on 31 December 2026, to be looked at again before the launch | |
+| First experiment | Chosen again later | Its texts belonged to the old first page |

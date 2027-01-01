@@ -1,5 +1,7 @@
 # Any Walks website: the new copy
 
+**Built on 1 January 2027.** From now on the words live in `site/pages.mjs`, `site/cities.mjs` and `creators/index.html` of `yuraka1/london-walks`, and this page is the draft they came from. The page for creators became shorter and simpler than part 14 below.
+
 Proposal, 1 January 2027. Nothing here is live.
 
 **How to read it.** Everything under a page is final wording, ready to be reviewed. Lines that begin with **Note** are for us and don't go on the page. A number such as [C3] means that the statement before it has to be checked before launch; the list is [at the end](#to-check-before-launch). `[Button]` is a button, `→` is a link.
