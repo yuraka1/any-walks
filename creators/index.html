@@ -16,9 +16,9 @@
 <style>
 /* Colours, type and buttons are those of the app: assets/css/base.css and walk.css. */
 @font-face{font-family:Overpass;font-weight:100 900;font-display:swap;src:url(../overpass.woff2) format('woff2')}
-:root{--paper:#f5f5f2;--ink:#12262b;--quiet:#4f6165;--line:#cbd5d3;--go:#14684e;--soft:#e4f0ea;--orange:#ff8a1f;--here:#ffc72e;--sans:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+:root{--paper:#f5f5f2;--ink:#12262b;--quiet:#4f6165;--line:#cbd5d3;--go:#14684e;--soft:#e4f0ea;--orange:#ff8a1f;--here:#ffc72e;--card:#fff;--deep:#12262b;--spot:#12262b;--on-spot:#fff;--tint:#0d4f3b;--foot:#12262b;--strip:#ffc72e;--strip-ink:#12262b;--sans:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;background:var(--ink)}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;background:var(--foot)}
 body{margin:0;background:var(--paper);color:var(--ink);font:400 18px/1.5 Overpass,var(--sans)}
 h1,h2,h3,p,ul,ol{margin:0}ul,ol{padding:0;list-style:none}
 h1,h2{font-weight:800;line-height:1.06;letter-spacing:-.02em;text-wrap:balance}
@@ -29,11 +29,11 @@ h3{font-size:22px;line-height:1.2;font-weight:800}
 .lead{max-width:60ch;margin-top:14px;color:var(--quiet)}
 a{color:var(--go)}
 :focus-visible{outline:3px solid var(--orange);outline-offset:3px;border-radius:6px}
-.button{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:6px 26px 2px;border-radius:14px;background:var(--orange);color:var(--ink);font-size:19px;font-weight:800;text-decoration:none}
+.button{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:6px 26px 2px;border-radius:14px;background:var(--orange);color:var(--deep);font-size:19px;font-weight:800;text-decoration:none}
 .name{font-weight:800;white-space:nowrap;word-spacing:-.25em}.name i{font-style:normal}.name i:before,.name i:after{color:var(--orange);content:"<";content:"<"/""}.name i:after{content:">";content:">"/""}
 /* The pin with headphones of the application form, with the man and the colours of the app. */
 
-.skip{position:absolute;z-index:2;left:12px;top:-80px;padding:12px 18px;border-radius:12px;background:#fff;font-weight:700}.skip:focus{top:12px}
+.skip{position:absolute;z-index:2;left:12px;top:-80px;padding:12px 18px;border-radius:12px;background:#fff;color:#14684e;font-weight:700}.skip:focus{top:12px}
 
 .top{position:relative;overflow:hidden;color:#fff;background:linear-gradient(#111827,#23344f 48%,#7b6b83 74%,#e7a978 92%)}
 .hero{padding:clamp(34px,6vw,72px) 0 calc(max(215px,25vw) + 84px)}
@@ -57,8 +57,8 @@ section{padding:clamp(62px,8vw,104px) 0}
 /* The dashed way of the icon joins the steps. */
 .steps{position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px;margin-top:44px}
 .steps li{position:relative}.steps li:not(:last-child)::before{content:"";position:absolute;left:58px;right:-28px;top:21px;border-top:4px dashed var(--orange)}
-.dot{display:grid;place-items:center;width:46px;height:46px;padding-top:4px;border-radius:50%;background:var(--ink);color:#fff;font-size:21px;font-weight:800;line-height:1}
-.steps li:last-child .dot{background:var(--here);color:var(--ink)}
+.dot{display:grid;place-items:center;width:46px;height:46px;padding-top:4px;border-radius:50%;background:var(--spot);color:var(--on-spot);font-size:21px;font-weight:800;line-height:1}
+.steps li:last-child .dot{background:var(--here);color:var(--deep)}
 .steps h3{margin:20px 0 8px}.steps p{color:var(--quiet)}
 
 .great .lead+.lead{margin-top:12px}
@@ -70,15 +70,15 @@ section{padding:clamp(62px,8vw,104px) 0}
 .door p{font-size:clamp(21px,2.6vw,27px);line-height:1.38;font-weight:600}.door p+p{margin-top:16px}
 .visit{padding-top:0}
 
-.part{background:var(--here)}
+.part{background:var(--strip);color:var(--strip-ink)}
 .part ul{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 40px;margin-top:40px}
-.part li{border-top:3px solid var(--ink);padding-top:14px}.part li p{margin-top:6px}
+.part li{border-top:3px solid currentColor;padding-top:14px}.part li p{margin-top:6px}
 .terms{max-width:60ch;margin-top:32px}
 
-.example{background:#fff}.example .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px 72px;align-items:center}
+.example{background:var(--card)}.example .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px 72px;align-items:center}
 .example .lead+.lead{margin-top:12px}
-.walk{overflow:hidden;border-radius:18px;background:#fff;box-shadow:0 6px 22px #12262b24}
-.walk h3{padding:20px 22px 15px;background:var(--ink);color:#fff;font-size:24px}
+.walk{overflow:hidden;border-radius:18px;background:var(--sheet,#fff);box-shadow:0 6px 22px #12262b24}
+.walk h3{padding:20px 22px 15px;background:var(--foot);color:#fff;font-size:24px}
 .walk ol{padding:8px 22px}
 .walk li{position:relative;display:grid;grid-template-columns:28px minmax(0,1fr);gap:0 14px;padding:13px 0 11px}
 .walk li:not(:last-child)::before{content:"";position:absolute;left:12px;top:44px;bottom:-10px;border-left:3px dashed var(--orange)}
@@ -86,10 +86,10 @@ section{padding:clamp(62px,8vw,104px) 0}
 .walk b{display:block;font-weight:800;line-height:1.3}.walk li span:last-child{color:var(--quiet);font-size:17px;line-height:1.4}
 .walk .foot{padding:14px 22px 12px;background:var(--soft);font-size:16px;line-height:1.4}
 
-.join{color:#fff;background:var(--ink)}
+.join{color:#fff;background:var(--foot)}
 .join .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:36px 72px;align-items:start}
 .join .lead{color:#dce6e3}.join .lead+.button{margin-top:28px}
-.apply{padding:26px 26px 24px;border-radius:18px;background:#fff;color:var(--ink)}
+.apply{padding:26px 26px 24px;border-radius:18px;background:var(--card);color:var(--ink)}
 .apply p{margin-top:8px}.apply ul{margin-top:16px}
 .apply li{padding:11px 0 8px;border-top:1px solid var(--line);font-weight:600}
 .apply .privacy{margin-top:14px;color:var(--quiet);font-size:16px;line-height:1.45}
@@ -113,7 +113,7 @@ section{padding:clamp(62px,8vw,104px) 0}
 @media(max-width:350px){.city li:nth-child(3){display:none}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 /* The bar on top and the foot: the same on every page of the site, also on the page for creators, which has its own colours and pictures. */
-:root{--night:#111827}
+:root{--night:#111827;--card:#fff;--deep:#12262b;--spot:#12262b;--on-spot:#fff;--tint:#0d4f3b;--foot:#12262b;--strip:#ffc72e;--strip-ink:#12262b;color-scheme:light}
 .bar{position:relative;z-index:3;background:var(--night);color:#fff}
 .bar .wrap{display:flex;align-items:center;gap:8px 20px;padding:calc(10px + env(safe-area-inset-top)) 0 10px}
 .bar a{color:#fff;text-decoration:none}
@@ -121,9 +121,9 @@ section{padding:clamp(62px,8vw,104px) 0}
 .name{font-weight:800;white-space:nowrap;word-spacing:-.25em}.name i{font-style:normal}.name i:before,.name i:after{color:var(--orange);content:"<";content:"<"/""}.name i:after{content:">";content:">"/""}
 .wide{display:flex;gap:20px;white-space:nowrap}.wide a,.open{display:inline-flex;align-items:center;min-height:44px;padding-top:3px;font-size:17px;font-weight:600}.wide a:hover,.wide [aria-current]{text-decoration:underline;text-decoration-color:var(--orange);text-decoration-thickness:3px;text-underline-offset:9px}
 .bar .open{white-space:pre;padding:4px 16px 1px;border:1px solid #ffffff80;border-radius:12px}
-.narrow{display:none}.narrow summary{display:flex;align-items:center;min-height:44px;padding:3px 4px 0;font-weight:700;cursor:pointer;list-style:none}.narrow summary::-webkit-details-marker{display:none}
+.narrow{display:none}.narrow summary{display:flex;align-items:center;justify-content:center;width:44px;min-height:44px;margin-right:-8px;cursor:pointer;list-style:none}.narrow .cross,.narrow[open] .lines{display:none}.narrow[open] .cross{display:inline}.narrow summary::-webkit-details-marker{display:none}
 .narrow nav{position:absolute;left:0;right:0;top:100%;padding:6px 20px 16px;background:var(--night);box-shadow:0 14px 26px #0006}.narrow nav a{display:flex;align-items:center;min-height:50px;border-top:1px solid #ffffff24;font-size:19px;font-weight:600}
-footer{color:#dce6e3;background:var(--ink)}footer .wrap{padding:44px 0 calc(28px + env(safe-area-inset-bottom))}
+footer{color:#dce6e3;background:var(--foot)}footer .wrap{padding:44px 0 calc(28px + env(safe-area-inset-bottom))}
 .foot-list{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:26px}footer h2{font-size:17px;letter-spacing:0;color:#fff}footer li a{display:inline-flex;align-items:center;min-height:44px;color:#dce6e3;font-size:17px}
 footer .plain{min-height:44px;padding:0;border:0;background:none;color:inherit;font:inherit;text-decoration:underline;cursor:pointer}
 footer p a{color:inherit}footer .line{color:#fff;font-weight:700}footer .line+p,footer p+p{margin-top:0;border-top:0;padding-top:8px}footer .line~p{padding-top:8px}footer p{max-width:46em;margin-top:26px;padding-top:18px;border-top:1px solid #ffffff2e;font-size:16px}
@@ -132,6 +132,8 @@ footer p a{color:inherit}footer .line{color:#fff;font-weight:700}footer .line+p,
 .open span+span{display:none}@media(max-width:520px){.open span{display:none}.open span+span{display:inline}}
 @media(max-width:359px){.bar .open{display:none}}
 @media(max-width:430px){.logo{font-size:19px}.logo img{width:28px;height:32px}.bar .open{padding:4px 11px 1px;font-size:16px}}
+/* In the dark: the night blue of the picture on top, never black. It follows the phone. The names are the same as by day, so nothing else changes. */
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--paper:#1c2840;--card:#25334f;--ink:#edf1f7;--quiet:#b9c4d6;--line:#42516e;--go:#93dcba;--soft:#2c4c52;--tint:#b9efd5;--spot:#edf1f7;--on-spot:#12262b;--foot:#111827;--map:#2b3a58;--grid:#374869;--frame:#42516e;--sheet:#2e3e5e;--strip:linear-gradient(#25334f,#4b4f70);--strip-ink:#fff;--strip-button:var(--orange);--on-strip:var(--deep);--ask:#2e3e5e;--ask-ink:#edf1f7;--ask-go:#93dcba}}
 </style>
 </head>
 <body>
@@ -139,7 +141,7 @@ footer p a{color:inherit}footer .line{color:#fff;font-weight:700}footer .line+p,
 <header class="bar"><div class="wrap"><a class="logo" href="../" aria-label="Any Walks, first page"><img src="../mark.svg" width="33" height="37" alt=""><span><em>&lt;</em>Any<em>&gt;</em>Walks</span></a>
  <nav class="wide" aria-label="Main"><a href="../how-it-works/">How it works</a><a href="../destinations/">Destinations</a><a href="../family-city-trips/">Families</a><a href="../save-money/">Save money</a><a href="../the-app/">The app</a><a aria-current="page" href="../creators/">For creators</a></nav>
  <a class="open" href="https://yuraka1.github.io/any-walks-trial/"><span>Open the app</span><span>Open app</span></a>
- <details class="narrow"><summary>Menu</summary><nav aria-label="Main, on a phone"><a href="../how-it-works/">How it works</a><a href="../destinations/">Destinations</a><a href="../family-city-trips/">Families</a><a href="../save-money/">Save money</a><a href="../the-app/">The app</a><a href="../plan-a-trip/">Plan a trip</a><a href="../tickets-and-attractions/">Tickets</a><a href="../guides-and-stories/">Guides and stories</a><a aria-current="page" href="../creators/">For creators</a><a href="https://yuraka1.github.io/any-walks-trial/">Open the test app</a></nav></details></div></header>
+ <details class="narrow"><summary aria-label="Menu"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path class="lines" d="M4 6.5h16M4 12h16M4 17.5h16"/><path class="cross" d="M6 6l12 12M18 6L6 18"/></svg></summary><nav aria-label="Main, on a phone"><a href="../how-it-works/">How it works</a><a href="../destinations/">Destinations</a><a href="../family-city-trips/">Families</a><a href="../save-money/">Save money</a><a href="../the-app/">The app</a><a href="../plan-a-trip/">Plan a trip</a><a href="../tickets-and-attractions/">Tickets</a><a href="../guides-and-stories/">Guides and stories</a><a aria-current="page" href="../creators/">For creators</a><a href="https://yuraka1.github.io/any-walks-trial/">Open the test app</a></nav></details></div></header>
 <main id="main">
 <div class="top">
  <div class="wrap hero">
@@ -217,7 +219,7 @@ footer p a{color:inherit}footer .line{color:#fff;font-weight:700}footer .line+p,
 </main>
 <footer><div class="wrap"><div class="foot-list"><div><h2>Plan</h2><ul><li><a href="../plan-a-trip/">Plan a trip itinerary</a></li><li><a href="../discover-places/">Discover places</a></li><li><a href="../city-walks/">City walks</a></li><li><a href="../family-city-trips/">Family city trips</a></li></ul></div><div><h2>Cities</h2><ul><li><a href="../destinations/">All destinations</a></li><li><a href="../destinations/london/">London</a></li><li><a href="../destinations/prague/">Prague</a></li></ul></div><div><h2>Money</h2><ul><li><a href="../save-money/">Save money</a></li><li><a href="../tickets-and-attractions/">Tickets and attractions</a></li></ul></div><div><h2>Any Walks</h2><ul><li><a href="../how-it-works/">How it works</a></li><li><a href="../the-app/">The app</a></li><li><a href="../guides-and-stories/">Guides and stories</a></li><li><a href="../creators/">For creators</a></li><li><a href="../privacy-and-data/">Privacy &amp; Data Guide</a></li><li><a href="https://yuraka1.github.io/any-walks-trial/">Open the test app</a></li></ul></div></div>
 <p class="line">Make every trip count.</p>
-<p>These pages set no cookies. If you say yes, we look at which pages and buttons people use. <button type="button" class="plain" data-count-choice>What we count</button></p><p>Prices and opening times change, so check with the place itself before you go.</p></div></footer>
-<script defer src="../count.js?9723f7e7" data-way="supabase" data-url="https://irxwvjjonyzqsvgiycdm.supabase.co" data-key="sb_publishable_NhNQVcfDLJvFzGFo70WwbA_AM9ZrjiL" data-card="trial:lw-flags" data-site="https://yuraka1.github.io/any-walks/" data-app="https://yuraka1.github.io/any-walks-trial/" data-page="creators/"></script>
+<p>These pages set no cookies. If you say yes, we look at which pages and buttons people use. <button type="button" class="plain" data-count-choice>What we count</button></p><p>Prices and opening times change, so check with the place itself before you go.</p><p>© 2027 <span class="name"><i>Any</i> Walks</span></p></div></footer>
+<script defer src="../count.js?0ed4d94e" data-way="supabase" data-url="https://irxwvjjonyzqsvgiycdm.supabase.co" data-key="sb_publishable_NhNQVcfDLJvFzGFo70WwbA_AM9ZrjiL" data-card="trial:lw-flags" data-site="https://yuraka1.github.io/any-walks/" data-app="https://yuraka1.github.io/any-walks-trial/" data-page="creators/"></script>
 </body>
 </html>
