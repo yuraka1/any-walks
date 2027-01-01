@@ -30,6 +30,7 @@ h3{font-size:22px;line-height:1.2;font-weight:800}
 a{color:var(--go)}
 :focus-visible{outline:3px solid var(--orange);outline-offset:3px;border-radius:6px}
 .button{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:6px 26px 2px;border-radius:14px;background:var(--orange);color:var(--ink);font-size:19px;font-weight:800;text-decoration:none}
+.name{font-weight:800;white-space:nowrap;word-spacing:-.25em}.name i{font-style:normal}.name i:before,.name i:after{color:var(--orange);content:"<";content:"<"/""}.name i:after{content:">";content:">"/""}
 /* The pin with headphones of the application form, with the man and the colours of the app. */
 
 .skip{position:absolute;z-index:2;left:12px;top:-80px;padding:12px 18px;border-radius:12px;background:#fff;font-weight:700}.skip:focus{top:12px}
@@ -117,9 +118,10 @@ section{padding:clamp(62px,8vw,104px) 0}
 .bar .wrap{display:flex;align-items:center;gap:8px 20px;padding:calc(10px + env(safe-area-inset-top)) 0 10px}
 .bar a{color:#fff;text-decoration:none}
 .logo{display:inline-flex;align-items:center;gap:8px;min-height:44px;margin-right:auto;font:800 22px/1 var(--sans);letter-spacing:-.5px;white-space:nowrap}.logo em{font-style:normal;color:var(--orange)}
-.wide{display:flex;gap:20px;white-space:nowrap}.wide a,.open{display:inline-flex;align-items:center;min-height:44px;font-size:17px;font-weight:600}.wide a:hover,.wide [aria-current]{text-decoration:underline;text-decoration-color:var(--orange);text-decoration-thickness:3px;text-underline-offset:9px}
+.name{font-weight:800;white-space:nowrap;word-spacing:-.25em}.name i{font-style:normal}.name i:before,.name i:after{color:var(--orange);content:"<";content:"<"/""}.name i:after{content:">";content:">"/""}
+.wide{display:flex;gap:20px;white-space:nowrap}.wide a,.open{display:inline-flex;align-items:center;min-height:44px;padding-top:3px;font-size:17px;font-weight:600}.wide a:hover,.wide [aria-current]{text-decoration:underline;text-decoration-color:var(--orange);text-decoration-thickness:3px;text-underline-offset:9px}
 .bar .open{white-space:pre;padding:4px 16px 1px;border:1px solid #ffffff80;border-radius:12px}
-.narrow{display:none}.narrow summary{display:flex;align-items:center;min-height:44px;padding:0 4px;font-weight:700;cursor:pointer;list-style:none}.narrow summary::-webkit-details-marker{display:none}
+.narrow{display:none}.narrow summary{display:flex;align-items:center;min-height:44px;padding:3px 4px 0;font-weight:700;cursor:pointer;list-style:none}.narrow summary::-webkit-details-marker{display:none}
 .narrow nav{position:absolute;left:0;right:0;top:100%;padding:6px 20px 16px;background:var(--night);box-shadow:0 14px 26px #0006}.narrow nav a{display:flex;align-items:center;min-height:50px;border-top:1px solid #ffffff24;font-size:19px;font-weight:600}
 footer{color:#dce6e3;background:var(--ink)}footer .wrap{padding:44px 0 calc(28px + env(safe-area-inset-bottom))}
 .foot-list{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:26px}footer h2{font-size:17px;letter-spacing:0;color:#fff}footer li a{display:inline-flex;align-items:center;min-height:44px;color:#dce6e3;font-size:17px}
@@ -136,14 +138,14 @@ footer p a{color:inherit}footer .line{color:#fff;font-weight:700}footer .line+p,
 <a class="skip" href="#main">Skip to the text</a>
 <header class="bar"><div class="wrap"><a class="logo" href="../" aria-label="Any Walks, first page"><img src="../mark.svg" width="33" height="37" alt=""><span><em>&lt;</em>Any<em>&gt;</em>Walks</span></a>
  <nav class="wide" aria-label="Main"><a href="../how-it-works/">How it works</a><a href="../destinations/">Destinations</a><a href="../family-city-trips/">Families</a><a href="../save-money/">Save money</a><a href="../the-app/">The app</a><a aria-current="page" href="../creators/">For creators</a></nav>
- <a class="open" href="https://yuraka1.github.io/any-walks-trial/"><span>Open the test app</span><span>Test app</span></a>
+ <a class="open" href="https://yuraka1.github.io/any-walks-trial/"><span>Open the app</span><span>Open app</span></a>
  <details class="narrow"><summary>Menu</summary><nav aria-label="Main, on a phone"><a href="../how-it-works/">How it works</a><a href="../destinations/">Destinations</a><a href="../family-city-trips/">Families</a><a href="../save-money/">Save money</a><a href="../the-app/">The app</a><a href="../plan-a-trip/">Plan a trip</a><a href="../tickets-and-attractions/">Tickets</a><a href="../guides-and-stories/">Guides and stories</a><a aria-current="page" href="../creators/">For creators</a><a href="https://yuraka1.github.io/any-walks-trial/">Open the test app</a></nav></details></div></header>
 <main id="main">
 <div class="top">
  <div class="wrap hero">
   <h1>Everyone walks past&nbsp;it. <br>You know the&nbsp;story.</h1>
   <p class="say">What if they could discover your story right there, on the doorstep?</p>
-  <p>Any Walks helps people explore a city on foot. Along the way, they’ll discover stories from people who know the places they’re visiting.</p>
+  <p><span class="name"><i>Any</i> Walks</span> helps people explore a city on foot. Along the way, they’ll discover stories from people who know the places they’re visiting.</p>
   <div class="go"><a class="button" href="#door" data-open="Become a creator">See how a story travels</a><a href="https://yuraka1.github.io/any-walks-trial/">Have a look at the test app</a></div>
   <p class="now" data-open="We’re looking for our first creators.">Applications are currently closed. We’re preparing the creator programme.</p>
  </div>
@@ -216,6 +218,6 @@ footer p a{color:inherit}footer .line{color:#fff;font-weight:700}footer .line+p,
 <footer><div class="wrap"><div class="foot-list"><div><h2>Plan</h2><ul><li><a href="../plan-a-trip/">Plan a trip itinerary</a></li><li><a href="../discover-places/">Discover places</a></li><li><a href="../city-walks/">City walks</a></li><li><a href="../family-city-trips/">Family city trips</a></li></ul></div><div><h2>Cities</h2><ul><li><a href="../destinations/">All destinations</a></li><li><a href="../destinations/london/">London</a></li><li><a href="../destinations/prague/">Prague</a></li></ul></div><div><h2>Money</h2><ul><li><a href="../save-money/">Save money</a></li><li><a href="../tickets-and-attractions/">Tickets and attractions</a></li></ul></div><div><h2>Any Walks</h2><ul><li><a href="../how-it-works/">How it works</a></li><li><a href="../the-app/">The app</a></li><li><a href="../guides-and-stories/">Guides and stories</a></li><li><a href="../creators/">For creators</a></li><li><a href="../privacy-and-data/">Privacy &amp; Data Guide</a></li><li><a href="https://yuraka1.github.io/any-walks-trial/">Open the test app</a></li></ul></div></div>
 <p class="line">Make every trip count.</p>
 <p>These pages set no cookies. If you say yes, we look at which pages and buttons people use. <button type="button" class="plain" data-count-choice>What we count</button></p><p>Prices and opening times change, so check with the place itself before you go.</p></div></footer>
-<script defer src="../count.js?32238599" data-way="supabase" data-url="https://irxwvjjonyzqsvgiycdm.supabase.co" data-key="sb_publishable_NhNQVcfDLJvFzGFo70WwbA_AM9ZrjiL" data-card="trial:lw-flags" data-site="https://yuraka1.github.io/any-walks/" data-app="https://yuraka1.github.io/any-walks-trial/" data-page="creators/"></script>
+<script defer src="../count.js?9723f7e7" data-way="supabase" data-url="https://irxwvjjonyzqsvgiycdm.supabase.co" data-key="sb_publishable_NhNQVcfDLJvFzGFo70WwbA_AM9ZrjiL" data-card="trial:lw-flags" data-site="https://yuraka1.github.io/any-walks/" data-app="https://yuraka1.github.io/any-walks-trial/" data-page="creators/"></script>
 </body>
 </html>
