@@ -36,7 +36,7 @@ a{color:var(--go);text-underline-offset:4px}
 .home section{padding:clamp(52px,7vw,92px) 0}
 .moments ol{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px;margin-top:34px}
 .moments li{position:relative;padding-top:22px}.moments li::before{content:"";position:absolute;left:0;right:-40px;top:0;border-top:5px dotted var(--orange)}.moments li:last-child::before{right:0}
-.moments p{margin-top:8px;color:var(--quiet)}.moments a,.split a,.read p a,.small a{display:inline-block;padding:3px 0}
+.moments p{margin-top:8px;color:var(--quiet)}.moments a,.split a:not(.button),.read p a,.small a{display:inline-block;padding:3px 0}
 .home .cities{background:var(--card)}.cities .cards{margin:32px 0 22px}
 .split{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:46px 64px}.split p{margin-top:12px;max-width:34em}
 
@@ -62,7 +62,7 @@ mark{padding:1px 4px;border-radius:4px;background:#ffc72e;color:#12262b;box-deco
 .links{max-width:40em;margin-top:14px;border-top:1px solid var(--line)}.links li{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0 20px;border-bottom:1px solid var(--line)}.links a{padding:13px 0 10px;font-weight:700}.links span{color:var(--quiet);font-size:16px}
 .places{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 56px;margin-top:20px}.places li{padding:18px 0 14px;border-top:1px solid var(--line)}.places p{margin-top:5px}.places .small{display:flex;flex-wrap:wrap;gap:2px 18px;align-items:center}.places .small a{padding:9px 0}.free{color:var(--tint);font-weight:700}
 .city-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 48px;align-items:center}.city-row .paper{overflow:hidden;border-radius:18px}.city-row p{margin-top:10px}.city-row .go{margin-top:18px}.city-row h2 a{color:inherit}
-.next{padding:clamp(46px,6vw,76px) 0;background:var(--strip);color:var(--strip-ink)}.home .next{padding:clamp(46px,6vw,76px) 0}.next p{max-width:34em;margin-top:10px;font-size:20px}.next a:not(.button){color:inherit}.next .button{background:var(--strip-button,var(--deep));color:var(--on-strip,#fff)}.next :focus-visible{outline-color:currentColor}
+.next{padding:clamp(46px,6vw,76px) 0;background:var(--strip);color:var(--strip-ink)}.next p{max-width:34em;margin-top:10px;font-size:20px}.next a:not(.button),.next .small{color:inherit}.next .small{font-size:16px}.next .button{background:var(--strip-button,var(--deep));color:var(--on-strip,#fff)}.next :focus-visible{outline-color:currentColor}
 
 @media(max-width:760px){.moments ol{grid-template-columns:minmax(0,1fr);gap:0}.moments li{padding:0 0 26px 28px}.moments li::before{left:4px;right:auto;top:6px;bottom:-6px;border-top:0;border-left:5px dotted var(--orange)}.moments li:last-child{padding-bottom:0}.moments li:last-child::before{right:auto;bottom:4px}
  .split,.places,.city-row{grid-template-columns:minmax(0,1fr)}.rows div{grid-template-columns:minmax(0,1fr)}}
@@ -78,6 +78,32 @@ mark{padding:1px 4px;border-radius:4px;background:#ffc72e;color:#12262b;box-deco
 @media(max-width:760px){.trouble,.sum{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:520px){.ready li{flex-wrap:wrap}.ready .button{width:100%;margin-top:10px}}
 .read .plain{padding:0;border:0;background:none;color:var(--go);font:inherit;font-weight:700;text-decoration:underline;cursor:pointer}.next .find{width:100%}
+/* The blue door: the one in the row that somebody has a story about, and the rest of its street. */
+.door{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:28px 64px;align-items:center}.door p{max-width:34em;margin-top:13px}
+.doors{display:block;width:100%;height:auto;border-radius:18px}.doors .wall{fill:var(--map)}.doors .frame,.doors .step{fill:var(--card);stroke:var(--line);stroke-width:1.5}.doors .glass{fill:var(--grid)}.doors .leaf{fill:#161c22}.doors .panel{fill:none;stroke:#ffffff26;stroke-width:2}.doors .knob{fill:#d9b45b}
+.doors .blue .leaf{fill:#2a72c8}.doors .blue .panel{stroke:#12427f8c}.doors .brush{fill:none;stroke:#8fc0f5;stroke-opacity:.6;stroke-width:1.6;stroke-linecap:round}.doors .way{fill:none;stroke:var(--orange);stroke-width:6;stroke-linecap:round;stroke-dasharray:1 14}.doors .here{fill:var(--here);stroke:var(--deep);stroke-width:3}
+.doors .dark{fill:#111827}.doors .stars{stroke:#fff;stroke-width:3;stroke-linecap:round}.doors .lit{fill:#ffd978}.doors .awning{fill:#fff}.doors .stripe{fill:var(--orange)}.doors .bread{fill:#b06a2c}.doors .sill{fill:#5a3a22}
+.doors .stone{fill:var(--card);stroke:var(--line);stroke-width:2}.doors .face{fill:#fff;stroke:#12262b;stroke-width:5}.doors .marks{stroke:#12262b;stroke-width:3}.doors .hands{fill:none;stroke:#12262b;stroke-width:5;stroke-linecap:round}
+.doors .sun{fill:var(--here)}.doors .river{fill:#5b9bd0}.doors .wave{fill:none;stroke:#fff;stroke-opacity:.75;stroke-width:3;stroke-linecap:round}.doors .ground{fill:#7f9f77}.doors .bench{fill:none;stroke:#5a3a22;stroke-width:6;stroke-linecap:round}
+/* Cards that go sideways on a phone and stand side by side on a wide screen. No boxes: a card is its picture and its words. */
+.rail{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px;margin-top:22px}.rail.two{grid-template-columns:repeat(2,minmax(0,1fr));gap:56px}.rail.street,.rail.walks{grid-template-columns:repeat(4,minmax(0,1fr));gap:30px 26px}.trail{display:none}
+.card h2,.card h3,.walks h3{font-size:21px;line-height:1.22;letter-spacing:-.005em}.card .doors+h2,.card .doors+h3{margin-top:14px}.card p{margin-top:7px}.card .small{line-height:1.45}.card .paper{margin-top:12px;overflow:hidden;border-radius:14px}.read .card h3{margin-top:0}.read .card .doors+h3{margin-top:14px}.card a:not(.button){display:inline-block;padding:3px 0}
+.day{margin-top:10px}.day li{display:grid;grid-template-columns:9.2em minmax(0,1fr) auto;align-items:center;gap:0 12px;padding:6px 0}.day li+li{border:0}.day span+span{grid-column:3;grid-row:1}.day i{grid-column:2;grid-row:1;height:12px;margin-top:0}
+.home .short{padding:clamp(34px,4.6vw,60px) 0}.short .wrap>p,.wrap.short>p{max-width:36em;margin-top:10px;font-size:clamp(18px,2vw,21px)}.both{display:flex;flex-wrap:wrap;gap:0 26px;margin-top:10px}.both a{display:inline-flex;align-items:center;min-height:44px;font-weight:700}
+.walks .walk-card{border:0;border-radius:0;background:none}.walks .paper{border-radius:14px;overflow:hidden}.walks .walk-words{padding:14px 0 0}.walks .walk-words ol{display:none}.walks .small{margin:6px 0 14px}.rail>:has(.own){grid-column:1/-1}.own{padding:26px 28px;border-radius:14px;color:var(--strip-ink);background:var(--strip)}.own .button{margin-top:16px;background:var(--strip-button,var(--deep));color:var(--on-strip,#fff)}.own .small,.own a:not(.button){color:inherit}
+.doors .trunk{stroke:#5a3a22;stroke-width:7}.doors .tree{fill:#5f8a5b}.doors .ladder{fill:none;stroke:#12262b;stroke-width:5;stroke-linecap:round}.doors .slide{fill:none;stroke:var(--orange);stroke-width:10;stroke-linecap:round}.doors .ticket{stroke:#12262b;stroke-width:2.5;stroke-linejoin:round}.doors .back{fill:#2a72c8}.doors .mid{fill:#fff}.doors .front{fill:var(--here)}.doors .tear{stroke:#12262b;stroke-width:2.5;stroke-dasharray:4 5}.doors .print{stroke:#12262b;stroke-width:5;stroke-linecap:round}
+.wrap.short>.swipe:first-child .rail{margin-top:0}
+@media(max-width:900px){.rail.street,.rail.walks{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.door{grid-template-columns:minmax(0,1fr);gap:22px}
+ .rail,.rail.two,.rail.street,.rail.walks{display:flex;gap:18px;margin:14px -20px 0;padding:0 20px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:0 20px;scrollbar-width:none}.rail::-webkit-scrollbar{display:none}.rail>*{flex:0 0 min(82%,330px);height:auto;scroll-snap-align:start}.rail.street>*{flex-basis:min(62%,250px)}.own{padding:20px}
+ .home .short{padding:28px 0 24px}.day li{grid-template-columns:minmax(0,1fr) auto;padding:2px 0 3px;font-size:16px;line-height:1.3}.day span+span{grid-column:2}.day i{grid-column:1/-1;grid-row:2;height:10px}
+ .hero .wrap{padding:22px 0 72px}.hero .lead{margin-top:14px}.hero .find{margin-top:16px}.hero .hint{margin-top:8px;font-size:15px}.hero .other a{margin-top:0}.route{height:82px}.read section{padding-top:30px}.read{padding-bottom:32px}.head .wrap{padding:10px 0 24px}.crumbs ol{margin-bottom:6px}.next{padding:30px 0}.next p{font-size:18px}}
+/* The swipe itself (what grows is inside of what stops at its place, or the two would pull at each other): a card grows to its full size as it comes in, and the point walks along the way below. */
+@supports (animation-timeline:view(inline)) and (timeline-scope:--way){@media(max-width:760px){.swipe{timeline-scope:--way}.swipe .rail{scroll-timeline:--way inline}
+ .trail{display:block;position:relative;width:96px;height:14px;margin-top:14px;background:radial-gradient(circle,var(--orange) 2px,#0000 2.5px) 0 50%/8px 8px repeat-x}.trail i{position:absolute;left:0;top:0;width:14px;height:14px;border:2px solid var(--deep);border-radius:50%;background:var(--here);animation:walk linear both;animation-timeline:--way}}
+ @media(max-width:760px) and (prefers-reduced-motion:no-preference){.rail>*>*{animation:come linear both;animation-timeline:view(inline)}}}
+@keyframes walk{to{left:82px}}
+@keyframes come{0%{transform:translateX(-5%) scale(.86)}40%,60%{transform:none}100%{transform:translateX(5%) scale(.86)}}
 /* The bar on top and the foot: the same on every page of the site, also on the page for creators, which has its own colours and pictures. */
 :root{--night:#111827;--card:#fff;--deep:#12262b;--spot:#12262b;--on-spot:#fff;--tint:#0d4f3b;--foot:#12262b;--strip:#ffc72e;--strip-ink:#12262b;color-scheme:light}
 .bar{position:relative;z-index:3;background:var(--night);color:#fff}
@@ -93,10 +119,10 @@ footer{color:#dce6e3;background:var(--foot)}footer .wrap{padding:44px 0 calc(28p
 .foot-list{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:26px}footer h2{font-size:17px;letter-spacing:0;color:#fff}footer li a{display:inline-flex;align-items:center;min-height:44px;color:#dce6e3;font-size:17px}
 footer .plain{min-height:44px;padding:0;border:0;background:none;color:inherit;font:inherit;text-decoration:underline;cursor:pointer}
 footer p a{color:inherit}footer .line{color:#fff;font-weight:700}footer .line+p,footer p+p{margin-top:0;border-top:0;padding-top:8px}footer .line~p{padding-top:8px}footer p{max-width:46em;margin-top:26px;padding-top:18px;border-top:1px solid #ffffff2e;font-size:16px}
-@media(max-width:760px){.foot-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){footer .wrap{padding:16px 0 calc(16px + env(safe-area-inset-bottom))}.foot-list,.foot-list ul{display:flex;flex-wrap:wrap;gap:0 20px}.foot-list>div,.foot-list ul{display:contents}.foot-list h2{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}footer li.again{display:none}footer li a{font-size:16px}footer p{margin-top:8px;padding-top:12px;font-size:15px;line-height:1.4}footer .plain{min-height:0}footer p+p,footer .line~p{padding-top:5px}}
 @media(max-width:1120px){.wide{display:none}.narrow{display:block}.bar .wrap{gap:8px 14px}}
-.open span+span{display:none}@media(max-width:520px){.open span{display:none}.open span+span{display:inline}}
 @media(max-width:359px){.bar .open{display:none}}
 @media(max-width:430px){.logo{font-size:19px}.logo img{width:28px;height:32px}.bar .open{padding:4px 11px 1px;font-size:16px}}
+@media(max-width:400px){.bar .wrap{gap:8px}.bar .open{padding-left:9px;padding-right:9px}}
 /* In the dark: the night blue of the picture on top, never black. It follows the phone. The names are the same as by day, so nothing else changes. */
 @media(prefers-color-scheme:dark){:root{color-scheme:dark;--paper:#1c2840;--card:#25334f;--ink:#edf1f7;--quiet:#b9c4d6;--line:#42516e;--go:#93dcba;--soft:#2c4c52;--tint:#b9efd5;--spot:#edf1f7;--on-spot:#12262b;--foot:#111827;--map:#2b3a58;--grid:#374869;--frame:#42516e;--sheet:#2e3e5e;--strip:linear-gradient(#25334f,#4b4f70);--strip-ink:#fff;--strip-button:var(--orange);--on-strip:var(--deep);--ask:#2e3e5e;--ask-ink:#edf1f7;--ask-go:#93dcba}}

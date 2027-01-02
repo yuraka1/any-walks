@@ -1,13 +1,13 @@
 // ---- Counting visits: how many come, how far they get, where they leave. The same file for the app and for the public site. docs/COUNTING.md ----
 // Everybody says only what happened: step, page, click, town. Where it goes is one entry of WAYS, so another service is another entry and nothing else changes.
 // Before an answer to the question one is added to a total, and nothing is kept on the phone. After Yes the phone has a random number. After No nothing is sent.
-// Where the owner can try another text on numbers.html. Way a is always what stands in the page. docs/COUNTING.md#experiments-ab
+// Where the owner can try another text on admin.html. Way a is always what stands in the page. docs/COUNTING.md#experiments-ab
 // On the site the place is marked data-try="home-lead"; in the app the text is asked for: lwCounting.words('app-lead','…').
 // Something other than a text is built in the code, if(lwCounting.way('app-order')==='b')…, and its entry says in other: what is different.
 const LW_PLACES={
- 'home-title':{what:'Site, first page: the headline',on:'site',now:'Spend less time planning your city trip.'},
- 'home-lead':{what:'Site, first page: words under the headline',on:'site',now:'Choose the places you don’t want to miss. We’ll help you fit them into your day. And if things don’t go to plan, it’s easy to change.'},
- 'home-button':{what:'Site, first page: the big button',on:'site',now:'Plan your trip'},
+ 'home-title':{what:'Site, first page: the headline',on:'site',now:'A city is more than a list of places.'},
+ 'home-lead':{what:'Site, first page: words under the headline',on:'site',now:'Make a day of the places you want to see. Find a route that makes sense, leave room for the unexpected, and enjoy the city at your own pace.'},
+ 'home-button':{what:'Site, first page: the big button',on:'site',now:'Plan your day'},
  'app-title':{what:'App, first screen: the headline',on:'app',now:'Let’s plan your day.'},
  'app-lead':{what:'App, first screen: words under the headline',on:'app',now:'Choose where you’re going, or see what’s near you.'}
 };
