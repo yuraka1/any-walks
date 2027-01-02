@@ -7,7 +7,7 @@
 const LW_PLACES={
  'home-title':{what:'Site, first page: the headline',on:'site',now:'A city is more than a list of places.'},
  'home-lead':{what:'Site, first page: words under the headline',on:'site',now:'Make a day of the places you want to see. Find a route that makes sense, leave room for the unexpected, and enjoy the city at your own pace.'},
- 'home-button':{what:'Site, first page: the big button',on:'site',now:'Plan your day'},
+ 'home-button':{what:'Site, first page: the big button',on:'site',now:'Walk your way'},
  'app-title':{what:'App, first screen: the headline',on:'app',now:'Let’s plan your day.'},
  'app-lead':{what:'App, first screen: words under the headline',on:'app',now:'Choose where you’re going, or see what’s near you.'}
 };
